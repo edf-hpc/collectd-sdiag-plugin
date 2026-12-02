@@ -21,11 +21,11 @@
 # along with collectd-sdiag-plugin.  If not, see
 # <http://www.gnu.org/licenses/>.
 
-import pyslurm
 import time
 
 def get_stats(debug=False):
 
+    import pyslurm
     stats = {}
     time_before = time.time()
     try:
